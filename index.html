@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fior d'Amore Photography — Giulia Leonte</title>
+  <meta name="description" content="Fine art couple photography a Roma e dintorni. Giulia Leonte cattura storie d'amore autentiche — proposte, anniversari, matrimoni.">
+  <meta property="og:title" content="Fior d'Amore Photography">
+  <meta property="og:description" content="Dove l'amore diventa arte. Fine art couple photography — Roma & Toscana.">
+  <meta property="og:image" content="images/hero-arch.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ═══ NAV ═══ -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav__logo">
+      <span class="nav__logo-script">Fior d'Amore</span>
+      <span class="nav__logo-sub">Photography</span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#about">Chi sono</a></li>
+      <li><a href="#services">Servizi</a></li>
+      <li><a href="#contact" class="nav__cta">Prenota</a></li>
+    </ul>
+    <button class="nav__burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="home">
+    <img src="images/hero-arch.png" alt="Proposta di matrimonio sotto l'arco" class="hero__img" fetchpriority="high">
+    <div class="hero__veil"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Fine Art Couple Photography</p>
+      <h1 class="hero__title">Dove l'amore<br><em>diventa arte</em></h1>
+      <p class="hero__place">Roma &middot; Toscana &middot; Ovunque nel mondo</p>
+      <a href="#portfolio" class="btn btn--ghost">Scopri le storie</a>
+    </div>
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span>Scorri</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══ MANIFESTO ═══ -->
+  <section class="manifesto">
+    <div class="manifesto__inner fade-up">
+      <div class="rule"></div>
+      <span class="eyebrow">Il mio credo</span>
+      <h2 class="manifesto__heading">
+        Le coppie meritano qualcosa di più<br>
+        di una semplice <em>documentazione.</em><br>
+        Meritano una storia.
+      </h2>
+      <p class="manifesto__body">
+        Ogni sguardo condiviso, ogni gesto silenzioso, ogni momento di vulnerabilità — questi sono i dettagli che costruiscono una vita insieme. Fior d'Amore cattura quello che spesso non si riesce a vedere: l'amore nella sua forma più autentica, in luoghi che respirano storia e bellezza.
+      </p>
+      <div class="rule"></div>
+    </div>
+  </section>
+
+  <!-- ═══ PORTFOLIO ═══ -->
+  <section class="portfolio" id="portfolio">
+
+    <!-- SET 1: Tuscany Proposal -->
+    <div class="portfolio-set">
+      <div class="portfolio-set__header fade-up">
+        <span class="portfolio-set__num">01</span>
+        <div>
+          <h2 class="portfolio-set__title">Un Sì tra i Giardini</h2>
+          <p class="portfolio-set__location">Villa Medicea &middot; Toscana</p>
+        </div>
+      </div>
+
+      <div class="gallery-grid gallery-grid--set1">
+        <div class="gallery-item" style="grid-column:1; grid-row:1/3;" data-index="0">
+          <img src="images/g1-01-tunnel.png" alt="Coppia sotto il tunnel verde" loading="lazy">
+        </div>
+        <div class="gallery-item" style="grid-column:2; grid-row:1;" data-index="1">
+          <img src="images/g1-04-arch-window.png" alt="Arco in pietra con vista panoramica" loading="lazy">
+        </div>
+        <div class="gallery-item" style="grid-column:3; grid-row:1;" data-index="2">
+          <img src="images/g1-05-waterfall.png" alt="Coppia alla cascata" loading="lazy">
+        </div>
+        <div class="gallery-item" style="grid-column:2; grid-row:2;" data-index="3">
+          <img src="images/g1-07-kiss-bw.png" alt="Bacio in bianco e nero" loading="lazy">
+        </div>
+        <div class="gallery-item" style="grid-column:3; grid-row:2;" data-index="4">
+          <img src="images/g1-08-flowers.png" alt="Bouquet di rose" loading="lazy">
+        </div>
+        <div class="gallery-item gallery-item--wide gallery-item--featured" style="grid-column:1/3; grid-row:3;" data-index="5">
+          <img src="images/hero-arch.png" alt="La proposta — lui in ginocchio sotto l'arco" loading="lazy">
+          <div class="gallery-item__label">La Proposta</div>
+        </div>
+        <div class="gallery-item" style="grid-column:3; grid-row:3;" data-index="6">
+          <img src="images/g1-06-walking.png" alt="Passeggiata romantica" loading="lazy">
+        </div>
+      </div>
+    </div>
+
+    <!-- SET 2: Rome Anniversary -->
+    <div class="portfolio-set portfolio-set--alt">
+      <div class="portfolio-set__header portfolio-set__header--right fade-up">
+        <div>
+          <h2 class="portfolio-set__title">Roma, Sempre</h2>
+          <p class="portfolio-set__location">Trastevere &middot; Trinità dei Monti &middot; Roma</p>
+        </div>
+        <span class="portfolio-set__num">02</span>
+      </div>
+
+      <div class="gallery-grid gallery-grid--set2">
+        <div class="gallery-item" style="grid-column:1; grid-row:1;" data-index="7">
+          <img src="images/g2-01-trastevere.png" alt="Coppia a Trastevere" loading="lazy">
+        </div>
+        <div class="gallery-item" style="grid-column:2; grid-row:1;" data-index="8">
+          <img src="images/g2-04-yellow-wall.png" alt="Muro arancione romano" loading="lazy">
+        </div>
+        <div class="gallery-item" style="grid-column:3; grid-row:1/3;" data-index="9">
+          <img src="images/g2-07-portrait-parasol.png" alt="Ritratto con ombrello" loading="lazy">
+        </div>
+        <div class="gallery-item" style="grid-column:1; grid-row:2;" data-index="10">
+          <img src="images/g2-03-rome-kiss.png" alt="Bacio a Roma" loading="lazy">
+        </div>
+        <div class="gallery-item" style="grid-column:2; grid-row:2;" data-index="11">
+          <img src="images/g2-08-dancing-steps.png" alt="Danza sui Gradini" loading="lazy">
+        </div>
+        <div class="gallery-item" style="grid-column:1; grid-row:3;" data-index="12">
+          <img src="images/g2-05-steps-back.png" alt="Trinità dei Monti, spalle" loading="lazy">
+        </div>
+        <div class="gallery-item gallery-item--wide gallery-item--featured" style="grid-column:2/4; grid-row:3;" data-index="13">
+          <img src="images/g2-06-parasol-light.png" alt="Ombrello contro la luce — Trinità dei Monti" loading="lazy">
+          <div class="gallery-item__label">Primo Anniversario &middot; Lieto Annuncio</div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="about" id="about">
+    <div class="about__inner">
+      <div class="about__visual fade-up">
+        <div class="about__img-wrap">
+          <img src="images/g1-02-terrace.png" alt="Coppia sulla terrazza toscana">
+        </div>
+        <div class="about__deco-frame"></div>
+      </div>
+      <div class="about__content fade-up">
+        <span class="eyebrow">Chi sono</span>
+        <h2 class="about__name">Giulia Leonte</h2>
+        <p class="about__role">Fotografa di coppie &middot; Roma</p>
+        <div class="about__rule"></div>
+        <p class="about__text">
+          Sono Giulia, fotografa con una passione viscerale per le storie d'amore. Ho scelto di non limitarmi a immortalare pose, ma di <strong>testimoniare momenti</strong> — quelli che accadono tra una foto e l'altra, quando la gente dimentica di essere fotografata.
+        </p>
+        <p class="about__text">
+          Ho girato ville toscane all'alba, camminato tra i sampietrini di Roma al tramonto, mi sono persa nei giardini di antiche dimore. Ogni set porta con sé una luce diversa, un'atmosfera irripetibile.
+        </p>
+        <blockquote class="about__quote">
+          "Capturing life in the most colorful way — Rome and everywhere."
+        </blockquote>
+        <a href="#contact" class="btn btn--dark">Lavoriamo insieme</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SERVICES ═══ -->
+  <section class="services" id="services">
+    <div class="services__container">
+      <div class="services__header fade-up">
+        <span class="eyebrow eyebrow--light">Cosa offro</span>
+        <h2 class="services__title">Servizi</h2>
+      </div>
+      <div class="services__grid">
+        <div class="service-card fade-up">
+          <span class="service-card__num">01</span>
+          <h3 class="service-card__name">Engagement</h3>
+          <p class="service-card__desc">Proposte di matrimonio, sessioni fidanzati, anniversary shoots. La storia del vostro amore raccontata con immagini che durano generazioni.</p>
+          <div class="service-card__tag">Da 2h &middot; Outdoor / Indoor</div>
+        </div>
+        <div class="service-card fade-up" style="transition-delay:.1s">
+          <span class="service-card__num">02</span>
+          <h3 class="service-card__name">Matrimonio</h3>
+          <p class="service-card__desc">Copertura completa del vostro giorno speciale. Dalla preparazione al ricevimento: reportage autentico e fine art portrait.</p>
+          <div class="service-card__tag">Full day &middot; Pacchetti su misura</div>
+        </div>
+        <div class="service-card fade-up" style="transition-delay:.2s">
+          <span class="service-card__num">03</span>
+          <h3 class="service-card__name">Famiglia</h3>
+          <p class="service-card__desc">Gravidanza, newborn, ritratti di famiglia. Ogni capitolo della vostra storia merita di essere immortalato con cura e calore.</p>
+          <div class="service-card__tag">Da 1h &middot; Studio / Location</div>
+        </div>
+        <div class="service-card fade-up" style="transition-delay:.3s">
+          <span class="service-card__num">04</span>
+          <h3 class="service-card__name">Destination</h3>
+          <p class="service-card__desc">Ovunque l'amore vi porti. Lavoro in tutta Italia e all'estero per catturare la vostra storia nei luoghi più belli del mondo.</p>
+          <div class="service-card__tag">Italia &middot; Europa &middot; Worldwide</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="contact" id="contact">
+    <div class="contact__bg-wrap">
+      <img src="images/g2-02-dance-bw.png" alt="" class="contact__bg-img" aria-hidden="true">
+      <div class="contact__veil"></div>
+    </div>
+    <div class="contact__inner fade-up">
+      <span class="eyebrow eyebrow--light">Iniziamo</span>
+      <h2 class="contact__title">Raccontami<br><em>la tua storia</em></h2>
+      <p class="contact__sub">Ogni grande storia d'amore merita di essere raccontata. Scriviamo insieme la vostra.</p>
+
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" name="nome" placeholder="Il tuo nome" required autocomplete="name">
+          </div>
+          <div class="form-group">
+            <input type="email" name="email" placeholder="Email" required autocomplete="email">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <select name="servizio">
+              <option value="" disabled selected>Tipo di servizio</option>
+              <option>Engagement / Fidanzati</option>
+              <option>Matrimonio</option>
+              <option>Anniversario</option>
+              <option>Famiglia / Gravidanza</option>
+              <option>Destination</option>
+              <option>Altro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <input type="text" name="data" placeholder="Data desiderata (gg/mm/aaaa)">
+          </div>
+        </div>
+        <div class="form-group">
+          <textarea name="messaggio" placeholder="Raccontami la vostra storia..." rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn btn--rose">Invia il messaggio</button>
+        <p class="form-success" id="formSuccess" aria-live="polite">Grazie! Ti rispondo entro 24h.</p>
+      </form>
+
+      <div class="contact__ig">
+        <a href="https://instagram.com/fior.d.amore" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          @fior.d.amore
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__script">Fior d'Amore</span>
+        <span class="footer__byline">Photography by Giulia Leonte</span>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">Chi sono</a>
+        <a href="#services">Servizi</a>
+        <a href="#contact">Contatti</a>
+      </nav>
+      <p class="footer__copy">&copy; 2026 Fior d'Amore Photography &middot; Tutti i diritti riservati</p>
+    </div>
+  </footer>
+
+  <!-- ═══ LIGHTBOX ═══ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizzatore foto">
+    <button class="lightbox__close" id="lbClose" aria-label="Chiudi">&#10005;</button>
+    <button class="lightbox__prev" id="lbPrev" aria-label="Foto precedente">&#8249;</button>
+    <div class="lightbox__stage">
+      <img src="" alt="" class="lightbox__img" id="lbImg">
+    </div>
+    <button class="lightbox__next" id="lbNext" aria-label="Foto successiva">&#8250;</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
