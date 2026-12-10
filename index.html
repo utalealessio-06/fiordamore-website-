@@ -37,9 +37,8 @@
     <img src="images/hero-arch.png" alt="Proposta di matrimonio sotto l'arco" class="hero__img" fetchpriority="high">
     <div class="hero__veil"></div>
     <div class="hero__content">
-      <p class="hero__eyebrow">Fine Art Couple Photography</p>
       <h1 class="hero__title">Dove l'amore<br><em>diventa arte</em></h1>
-      <p class="hero__place">Roma &middot; Toscana &middot; Ovunque nel mondo</p>
+      <p class="hero__place">Fine art couple photography &middot; Roma &middot; Toscana &middot; Ovunque</p>
       <a href="#portfolio" class="btn btn--ghost">Scopri le storie</a>
     </div>
     <div class="hero__scroll-hint" aria-hidden="true">
@@ -52,7 +51,6 @@
   <section class="manifesto">
     <div class="manifesto__inner fade-up">
       <div class="rule"></div>
-      <span class="eyebrow">Il mio credo</span>
       <h2 class="manifesto__heading">
         Le coppie meritano qualcosa di più<br>
         di una semplice <em>documentazione.</em><br>
@@ -68,74 +66,158 @@
   <!-- ═══ PORTFOLIO ═══ -->
   <section class="portfolio" id="portfolio">
 
-    <!-- SET 1: Tuscany Proposal -->
-    <div class="portfolio-set">
-      <div class="portfolio-set__header fade-up">
-        <span class="portfolio-set__num">01</span>
-        <div>
-          <h2 class="portfolio-set__title">Un Sì tra i Giardini</h2>
-          <p class="portfolio-set__location">Villa Medicea &middot; Toscana</p>
-        </div>
-      </div>
+    <!-- CAPITOLO 1 — collage editoriale -->
+    <div class="chapter">
+      <div class="chapter__ghost" data-drift="-0.25" aria-hidden="true">Toscana</div>
 
-      <div class="gallery-grid gallery-grid--set1">
-        <div class="gallery-item" style="grid-column:1; grid-row:1/3;" data-index="0">
-          <img src="images/g1-01-tunnel.png" alt="Coppia sotto il tunnel verde" loading="lazy">
+      <header class="chapter__head fade-up">
+        <span class="chapter__num" aria-hidden="true">01</span>
+        <h2 class="chapter__title">Un Sì tra<br><em>i Giardini</em></h2>
+        <p class="chapter__location">Villa Medicea &middot; Toscana</p>
+      </header>
+
+      <div class="collage">
+        <div class="collage__row">
+          <figure class="frame frame--arch" style="--col:1 / 6;" data-reveal="up" data-speed="0.06">
+            <div class="frame__inner"><div class="frame__mask" data-lb>
+              <img src="images/g1-01-tunnel.png" alt="Coppia sotto il tunnel verde" loading="lazy">
+            </div></div>
+            <figcaption class="frame__cap"><span>i.</span> Il tunnel di glicine</figcaption>
+          </figure>
+          <figure class="frame" style="--col:8 / 12; --mt:22vh;" data-reveal="down" data-speed="-0.1">
+            <div class="frame__inner"><div class="frame__mask" data-lb>
+              <img src="images/g1-04-arch-window.png" alt="Arco in pietra con vista panoramica" loading="lazy">
+            </div></div>
+            <figcaption class="frame__cap"><span>ii.</span> Una finestra sulla valle</figcaption>
+          </figure>
         </div>
-        <div class="gallery-item" style="grid-column:2; grid-row:1;" data-index="1">
-          <img src="images/g1-04-arch-window.png" alt="Arco in pietra con vista panoramica" loading="lazy">
+
+        <div class="collage__row">
+          <p class="collage__note fade-up" style="--col:1 / 4; --mt:24vh;">
+            &ldquo;Lei non sapeva nulla. Lui aveva le mani che tremavano.&rdquo;
+          </p>
+          <figure class="frame" style="--col:5 / 9; --mt:-6vh;" data-reveal="left" data-speed="0.12">
+            <div class="frame__inner"><div class="frame__mask" data-lb>
+              <img src="images/g1-07-kiss-bw.png" alt="Bacio in bianco e nero" loading="lazy">
+            </div></div>
+            <figcaption class="frame__cap"><span>iii.</span> Il primo bacio da fidanzati</figcaption>
+          </figure>
+          <figure class="frame frame--small" style="--col:10 / 13; --mt:30vh;" data-reveal="iris" data-speed="-0.18">
+            <div class="frame__inner"><div class="frame__mask" data-lb>
+              <img src="images/g1-08-flowers.png" alt="Bouquet di rose" loading="lazy">
+            </div></div>
+          </figure>
         </div>
-        <div class="gallery-item" style="grid-column:3; grid-row:1;" data-index="2">
-          <img src="images/g1-05-waterfall.png" alt="Coppia alla cascata" loading="lazy">
+
+        <div class="collage__row">
+          <figure class="frame" style="--col:2 / 5; --mt:8vh;" data-reveal="right" data-speed="-0.08" data-crop="1.35">
+            <div class="frame__inner"><div class="frame__mask" data-lb>
+              <img src="images/g1-03-fountain.png" alt="Coppia alla fontana" loading="lazy">
+            </div></div>
+            <figcaption class="frame__cap"><span>iv.</span> La fontana</figcaption>
+          </figure>
+          <figure class="frame frame--arch" style="--col:6 / 11; --mt:-4vh;" data-reveal="up" data-speed="0.1">
+            <div class="frame__inner"><div class="frame__mask" data-lb>
+              <img src="images/g1-05-waterfall.png" alt="Coppia alla cascata" loading="lazy">
+            </div></div>
+            <figcaption class="frame__cap"><span>v.</span> Il rumore dell&rsquo;acqua</figcaption>
+          </figure>
         </div>
-        <div class="gallery-item" style="grid-column:2; grid-row:2;" data-index="3">
-          <img src="images/g1-07-kiss-bw.png" alt="Bacio in bianco e nero" loading="lazy">
-        </div>
-        <div class="gallery-item" style="grid-column:3; grid-row:2;" data-index="4">
-          <img src="images/g1-08-flowers.png" alt="Bouquet di rose" loading="lazy">
-        </div>
-        <div class="gallery-item gallery-item--wide gallery-item--featured" style="grid-column:1/3; grid-row:3;" data-index="5">
-          <img src="images/hero-arch.png" alt="La proposta — lui in ginocchio sotto l'arco" loading="lazy">
-          <div class="gallery-item__label">La Proposta</div>
-        </div>
-        <div class="gallery-item" style="grid-column:3; grid-row:3;" data-index="6">
-          <img src="images/g1-06-walking.png" alt="Passeggiata romantica" loading="lazy">
+
+        <div class="collage__row">
+          <figure class="frame" style="--col:1 / 5; --mt:10vh;" data-reveal="down" data-speed="0.14">
+            <div class="frame__inner"><div class="frame__mask" data-lb>
+              <img src="images/g1-02-terrace.png" alt="Coppia sulla terrazza" loading="lazy">
+            </div></div>
+            <figcaption class="frame__cap"><span>vi.</span> La terrazza</figcaption>
+          </figure>
+          <figure class="frame frame--small" style="--col:8 / 11; --mt:26vh;" data-reveal="iris" data-speed="-0.12">
+            <div class="frame__inner"><div class="frame__mask" data-lb>
+              <img src="images/g1-06-walking.png" alt="Passeggiata romantica" loading="lazy">
+            </div></div>
+            <figcaption class="frame__cap"><span>vii.</span> Verso il tramonto</figcaption>
+          </figure>
         </div>
       </div>
     </div>
 
-    <!-- SET 2: Rome Anniversary -->
-    <div class="portfolio-set portfolio-set--alt">
-      <div class="portfolio-set__header portfolio-set__header--right fade-up">
-        <div>
-          <h2 class="portfolio-set__title">Roma, Sempre</h2>
-          <p class="portfolio-set__location">Trastevere &middot; Trinità dei Monti &middot; Roma</p>
+    <!-- LA PROPOSTA — immagine che si apre dall'arco -->
+    <div class="proposta" id="proposta">
+      <div class="proposta__sticky">
+        <div class="proposta__media" data-lb>
+          <img src="images/hero-arch.png" alt="La proposta — lui in ginocchio sotto l'arco" loading="lazy">
         </div>
-        <span class="portfolio-set__num">02</span>
+        <h3 class="proposta__words" aria-label="La Proposta">
+          <span class="proposta__w proposta__w--l">La</span>
+          <span class="proposta__w proposta__w--r"><em>Proposta</em></span>
+        </h3>
+        <p class="proposta__cap">Sotto l&rsquo;arco di pietra, un ginocchio a terra.<br>Il resto lo racconta la luce.</p>
       </div>
+    </div>
 
-      <div class="gallery-grid gallery-grid--set2">
-        <div class="gallery-item" style="grid-column:1; grid-row:1;" data-index="7">
-          <img src="images/g2-01-trastevere.png" alt="Coppia a Trastevere" loading="lazy">
+    <!-- DIVIDER tra i due capitoli -->
+    <div class="portfolio-divider">
+      <div class="portfolio-divider__line"></div>
+      <div class="portfolio-divider__center fade-up">
+        <span class="portfolio-divider__eyebrow">Due storie</span>
+        <p class="portfolio-divider__text">Ogni coppia è un universo a sé. Due vite, due luoghi, una sola fotografa.</p>
+      </div>
+      <div class="portfolio-divider__line"></div>
+    </div>
+
+    <!-- CAPITOLO 2 — racconto orizzontale -->
+    <div class="roma" id="roma">
+      <div class="roma__sticky">
+        <div class="roma__ghost" aria-hidden="true">Roma</div>
+
+        <header class="roma__head">
+          <span class="chapter__num" aria-hidden="true">02</span>
+          <h2 class="chapter__title">Roma,<br><em>Sempre</em></h2>
+          <p class="chapter__location">Trastevere &middot; Trinità dei Monti</p>
+        </header>
+
+        <div class="roma__track">
+          <figure class="slide slide--arch slide--up">
+            <div class="slide__mask" data-lb><img src="images/g2-01-trastevere.png" alt="Coppia a Trastevere" loading="lazy"></div>
+            <figcaption class="slide__cap">Trastevere, ore 19:12</figcaption>
+          </figure>
+          <figure class="slide slide--down slide--sm">
+            <div class="slide__mask" data-lb><img src="images/g2-04-yellow-wall.png" alt="Muro arancione romano" loading="lazy"></div>
+            <figcaption class="slide__cap">Il muro color albicocca</figcaption>
+          </figure>
+          <figure class="slide slide--lg">
+            <div class="slide__mask" data-lb><img src="images/g2-07-portrait-parasol.png" alt="Ritratto con ombrello" loading="lazy"></div>
+            <figcaption class="slide__cap">Lei, e l&rsquo;ombrellino</figcaption>
+          </figure>
+          <figure class="slide slide--arch slide--down">
+            <div class="slide__mask" data-lb><img src="images/g2-03-rome-kiss.png" alt="Bacio a Roma" loading="lazy"></div>
+            <figcaption class="slide__cap">Un bacio tra i sampietrini</figcaption>
+          </figure>
+          <figure class="slide slide--up slide--sm" data-crop="1.35">
+            <div class="slide__mask" data-lb><img src="images/g2-02-dance-bw.png" alt="Ballo in bianco e nero" loading="lazy"></div>
+            <figcaption class="slide__cap">Bianco, nero, musica</figcaption>
+          </figure>
+          <figure class="slide">
+            <div class="slide__mask" data-lb><img src="images/g2-08-dancing-steps.png" alt="Danza sui gradini" loading="lazy"></div>
+            <figcaption class="slide__cap">Danza sulla scalinata</figcaption>
+          </figure>
+          <figure class="slide slide--arch slide--up slide--sm">
+            <div class="slide__mask" data-lb><img src="images/g2-05-steps-back.png" alt="Trinità dei Monti, di spalle" loading="lazy"></div>
+            <figcaption class="slide__cap">Trinità dei Monti</figcaption>
+          </figure>
+          <figure class="slide slide--lg slide--down">
+            <div class="slide__mask" data-lb><img src="images/g2-06-parasol-light.png" alt="Ombrello contro la luce — Trinità dei Monti" loading="lazy"></div>
+            <figcaption class="slide__cap">Primo anniversario &middot; lieto annuncio</figcaption>
+          </figure>
+          <div class="slide slide--end">
+            <p class="slide__end-text">La prossima storia<br><em>potrebbe essere la vostra.</em></p>
+            <a href="#contact" class="btn btn--dark">Prenota</a>
+          </div>
         </div>
-        <div class="gallery-item" style="grid-column:2; grid-row:1;" data-index="8">
-          <img src="images/g2-04-yellow-wall.png" alt="Muro arancione romano" loading="lazy">
-        </div>
-        <div class="gallery-item" style="grid-column:3; grid-row:1/3;" data-index="9">
-          <img src="images/g2-07-portrait-parasol.png" alt="Ritratto con ombrello" loading="lazy">
-        </div>
-        <div class="gallery-item" style="grid-column:1; grid-row:2;" data-index="10">
-          <img src="images/g2-03-rome-kiss.png" alt="Bacio a Roma" loading="lazy">
-        </div>
-        <div class="gallery-item" style="grid-column:2; grid-row:2;" data-index="11">
-          <img src="images/g2-08-dancing-steps.png" alt="Danza sui Gradini" loading="lazy">
-        </div>
-        <div class="gallery-item" style="grid-column:1; grid-row:3;" data-index="12">
-          <img src="images/g2-05-steps-back.png" alt="Trinità dei Monti, spalle" loading="lazy">
-        </div>
-        <div class="gallery-item gallery-item--wide gallery-item--featured" style="grid-column:2/4; grid-row:3;" data-index="13">
-          <img src="images/g2-06-parasol-light.png" alt="Ombrello contro la luce — Trinità dei Monti" loading="lazy">
-          <div class="gallery-item__label">Primo Anniversario &middot; Lieto Annuncio</div>
+
+        <div class="roma__progress" aria-hidden="true">
+          <span class="roma__count"><b id="romaNow">01</b> / <span id="romaTot">08</span></span>
+          <div class="roma__bar"><div class="roma__bar-fill" id="romaBar"></div></div>
         </div>
       </div>
     </div>
@@ -144,29 +226,20 @@
 
   <!-- ═══ ABOUT ═══ -->
   <section class="about" id="about">
-    <div class="about__inner">
-      <div class="about__visual fade-up">
-        <div class="about__img-wrap">
-          <img src="images/g1-02-terrace.png" alt="Coppia sulla terrazza toscana">
-        </div>
-        <div class="about__deco-frame"></div>
-      </div>
-      <div class="about__content fade-up">
-        <span class="eyebrow">Chi sono</span>
-        <h2 class="about__name">Giulia Leonte</h2>
-        <p class="about__role">Fotografa di coppie &middot; Roma</p>
-        <div class="about__rule"></div>
-        <p class="about__text">
-          Sono Giulia, fotografa con una passione viscerale per le storie d'amore. Ho scelto di non limitarmi a immortalare pose, ma di <strong>testimoniare momenti</strong> — quelli che accadono tra una foto e l'altra, quando la gente dimentica di essere fotografata.
-        </p>
-        <p class="about__text">
-          Ho girato ville toscane all'alba, camminato tra i sampietrini di Roma al tramonto, mi sono persa nei giardini di antiche dimore. Ogni set porta con sé una luce diversa, un'atmosfera irripetibile.
-        </p>
-        <blockquote class="about__quote">
-          "Capturing life in the most colorful way — Rome and everywhere."
-        </blockquote>
-        <a href="#contact" class="btn btn--dark">Lavoriamo insieme</a>
-      </div>
+    <div class="about__inner fade-up">
+      <h2 class="about__name">Giulia Leonte</h2>
+      <p class="about__role">Fotografa di coppie &middot; Roma</p>
+      <div class="about__rule"></div>
+      <p class="about__text">
+        Sono Giulia, fotografa con una passione viscerale per le storie d'amore. Ho scelto di non limitarmi a immortalare pose, ma di <strong>testimoniare momenti</strong> — quelli che accadono tra una foto e l'altra, quando la gente dimentica di essere fotografata.
+      </p>
+      <p class="about__text">
+        Ho girato ville toscane all'alba, camminato tra i sampietrini di Roma al tramonto, mi sono persa nei giardini di antiche dimore. Ogni set porta con sé una luce diversa, un'atmosfera irripetibile.
+      </p>
+      <blockquote class="about__quote">
+        "Capturing life in the most colorful way — Rome and everywhere."
+      </blockquote>
+      <a href="#contact" class="btn btn--dark">Lavoriamo insieme</a>
     </div>
   </section>
 
@@ -174,7 +247,6 @@
   <section class="services" id="services">
     <div class="services__container">
       <div class="services__header fade-up">
-        <span class="eyebrow eyebrow--light">Cosa offro</span>
         <h2 class="services__title">Servizi</h2>
       </div>
       <div class="services__grid">
@@ -213,7 +285,6 @@
       <div class="contact__veil"></div>
     </div>
     <div class="contact__inner fade-up">
-      <span class="eyebrow eyebrow--light">Iniziamo</span>
       <h2 class="contact__title">Raccontami<br><em>la tua storia</em></h2>
       <p class="contact__sub">Ogni grande storia d'amore merita di essere raccontata. Scriviamo insieme la vostra.</p>
 
@@ -280,10 +351,11 @@
     <button class="lightbox__close" id="lbClose" aria-label="Chiudi">&#10005;</button>
     <button class="lightbox__prev" id="lbPrev" aria-label="Foto precedente">&#8249;</button>
     <div class="lightbox__stage">
-      <img src="" alt="" class="lightbox__img" id="lbImg">
     </div>
     <button class="lightbox__next" id="lbNext" aria-label="Foto successiva">&#8250;</button>
   </div>
+
+  <div class="cursor" id="cursor" aria-hidden="true">Apri</div>
 
   <script src="js/main.js"></script>
 </body>
